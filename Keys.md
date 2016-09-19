@@ -1,6 +1,7 @@
 |Client Version|Key <sub><sup>_(hexadecimal)_</sup></sub>                         |
 |--------------|------------------------------------------------------------------|
-|1.2.3      |`ba105f0d3a099414d154046f41d80cf122b49902eab03b78a912f3c66dba2c39 `|
+|1.2.3       |`ba105f0d3a099414d154046f41d80cf122b49902eab03b78a912f3c66dba2c39 `|
 |1.4.1       |`9bc23206948f104820e347ed47fa92256ca843b72aec503a0982889cd6a7eb38`|
+|1.5.0       |`bbdba8653396d1df84efaea923ecd150d15eb526a46a6c39b53dac974fff3829`|
 
 See [[Key Offsets]] for their offsets.
