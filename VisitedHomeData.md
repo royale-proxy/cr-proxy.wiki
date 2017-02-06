@@ -23,6 +23,8 @@ The most useful information that isn't clear in the message itself will be in th
 * id 10: Total Donations
 * id 21: Challenge Cards won
 
+# profileInfo3
+
 ## profileInfoComponent type 5
 
 * id 6: Highest Trophies
